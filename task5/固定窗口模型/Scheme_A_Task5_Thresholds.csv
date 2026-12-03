@@ -1,0 +1,3 @@
+﻿Threshold,Value,Method,Valid_Samples,Total_Months,Frozen_At
+Growth,0.03058677396196563,"Median(Real PIT As-of Growth YoY, 2005-01~2012-12) — same as main model",96,96,2013-01-01
+Inflation,0.027382194021130846,"Median(Real PIT As-of Inflation YoY, 2005-01~2012-12) — same as main model",96,96,2013-01-01

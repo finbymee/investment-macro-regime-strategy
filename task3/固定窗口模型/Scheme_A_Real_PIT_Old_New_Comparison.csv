@@ -1,0 +1,7 @@
+﻿item,old,new,diff,note
+Growth_Threshold,0.025514,0.030587,0.005073,t-2 vs Real PIT
+Inflation_Threshold,0.027013,0.027382,0.000369,t-2 vs Real PIT
+Regime_Flips,10.0,10.0,0.0,2013-2025 regime changes
+Asset_Selection_Changes,0.0,47.0,47.0,asset selection changes
+RiskFree_Months,30.0,17.0,-13.0,100% risk-free months
+Monthly_Return_Mean,0.01139587159276043,0.010789624870739223,-0.0006062467220212062,average monthly return

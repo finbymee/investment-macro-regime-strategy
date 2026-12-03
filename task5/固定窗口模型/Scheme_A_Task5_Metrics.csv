@@ -1,0 +1,10 @@
+﻿Metric,Value,Note
+Annualized Return,0.111796137513956,"CAGR 13.0y, EST=90, MIN=12"
+Annualized Volatility,0.1396948291602587,std*√12
+Sharpe Ratio,0.7123400541800678,√12*mean(ex)/std(ex)
+Maximum Drawdown,-0.1847529158628446,2020-01~2020-03
+Total Wealth,3.965766063356596,1.0起始
+Mean Monthly,0.009680082809761518,
+Median Monthly,0.00693262116504185,
+Positive Months,0.717948717948718,
+Risk-Free Months,24.0,MIN=12

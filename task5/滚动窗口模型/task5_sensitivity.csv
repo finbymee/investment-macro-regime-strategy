@@ -1,0 +1,3 @@
+﻿window_months,minimum_regime_months,minimum_regime_share,months,annualized_return,annualized_volatility,annualized_sharpe,maximum_drawdown,drawdown_trough,ending_wealth,risk_free_months,etf_months,min_matched_months,different_regime,different_allocation,different_rf_branch,different_etf_pair_when_both_hold_etf
+60,8,0.13333333333333333,156,0.1418037381439099,0.12740828903985288,0.9739364189033708,-0.1594835654663922,2015-08,5.606463338608004,25,131,3,0,0,0,0
+90,12,0.13333333333333333,156,0.11544452006628836,0.13463050647330863,0.7573544723790833,-0.2342772797492546,2022-09,4.138316142308264,5,151,8,34,96,20,76

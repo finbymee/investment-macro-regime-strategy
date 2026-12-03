@@ -1,0 +1,25 @@
+﻿Metric,Value,Definition
+Strategy,Regime-based Portfolio — Scheme A (Real PIT As-of),Uses the approved candidate Scheme A monthly allocation.
+Backtest period,2013-01 to 2025-12,156 monthly holding-period returns.
+Number of months,156,Complete monthly observations.
+Cumulative return,3.731679027177522,"Ending wealth divided by initial wealth, minus one."
+Ending wealth index,4.731679027177522,Initial wealth = 1.00 at 2012-12.
+Annualized return (CAGR),0.12700087193418264,(Ending wealth)^(12 / number of months) - 1.
+Annualized arithmetic return,0.12947549844887082,"Mean monthly portfolio return × 12; supplementary, not CAGR."
+Annualized volatility,0.13683634957694013,Sample standard deviation of monthly portfolio returns × √12.
+Annualized Sharpe ratio,0.8249259600935522,√12 × mean monthly excess return / sample standard deviation of monthly excess return.
+Maximum drawdown,-0.17339779671943467,Minimum monthly wealth / previous running peak - 1.
+Maximum drawdown peak month,2020-01,Peak immediately preceding the maximum drawdown.
+Maximum drawdown trough month,2020-03,Month of the lowest wealth relative to the prior peak.
+Positive months,109,Count of months with a positive portfolio return.
+Positive month ratio,0.6987179487179487,Positive months / 156.
+Risk-free allocation months,17,Months with 100% risk-free allocation due to insufficient regime samples.
+Risk-free allocation ratio,0.10897435897435898,Risk-free allocation months / 156.
+Low-sample warning months,8,Months with regime sample count between 8 and 11.
+Best month,2022-10,Month with highest portfolio return.
+Best monthly return,0.13441102617966977,Maximum monthly portfolio return.
+Worst month,2022-06,Month with lowest portfolio return.
+Worst monthly return,-0.10992703707060639,Minimum monthly portfolio return.
+Max return reconciliation error,9.90960785651751e-17,Difference between recomputed holdings return and supplied next_month_return.
+Risk-free proxy,DGS1MO monthly average / 1200,Approximate monthly risk-free rate; not an exact T-bill holding-period total return.
+Transaction costs,Not included,"Monthly 50/50 rebalancing; no fees, taxes, slippage or market impact."

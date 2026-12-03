@@ -1,0 +1,63 @@
+{
+  "minimum_regime_share": "2/15",
+  "window_60": {
+    "minimum_regime_months": 8,
+    "regime_counts": {
+      "Slowdown": 54,
+      "Expansion": 24,
+      "Stagflation": 35,
+      "Overheating": 43
+    },
+    "risk_free_by_regime": {
+      "Slowdown": 0,
+      "Expansion": 9,
+      "Stagflation": 16,
+      "Overheating": 0
+    },
+    "risk_free_months": 25,
+    "etf_months": 131,
+    "exact_floor_months": 14,
+    "min_matched_months": 3
+  },
+  "window_90": {
+    "minimum_regime_months": 12,
+    "regime_counts": {
+      "Slowdown": 45,
+      "Expansion": 22,
+      "Overheating": 41,
+      "Stagflation": 48
+    },
+    "risk_free_by_regime": {
+      "Slowdown": 0,
+      "Expansion": 0,
+      "Overheating": 0,
+      "Stagflation": 5
+    },
+    "risk_free_months": 5,
+    "etf_months": 151,
+    "exact_floor_months": 1,
+    "min_matched_months": 8
+  },
+  "window_90_vs_60": {
+    "different_regime": 34,
+    "different_allocation": 96,
+    "different_rf_branch": 20,
+    "different_etf_pair_when_both_hold_etf": 76
+  },
+  "equal_weight_reconstruction_max_abs_error": 3.0531133177191805e-16,
+  "markowitz_return_reconstruction_max_abs_error": 1.1796119636642288e-16,
+  "markowitz_weight_sum_max_abs_error": 4.107825191113079e-15,
+  "markowitz_observed_min_weight": 0.0,
+  "markowitz_observed_max_weight": 0.4,
+  "inferred_markowitz_96_max_weight_error": 0.0032460989618229297,
+  "inferred_markowitz_96_max_return_error": 0.0002038718716390886,
+  "reconstructed_markowitz_60_perf": {
+    "months": 156,
+    "annualized_return": 0.11088958311321617,
+    "annualized_volatility": 0.0974394404494277,
+    "annualized_sharpe": 0.9680821205159831,
+    "maximum_drawdown": -0.23160825953700637,
+    "drawdown_trough": "2022-09",
+    "ending_wealth": 3.923933394043278
+  }
+}

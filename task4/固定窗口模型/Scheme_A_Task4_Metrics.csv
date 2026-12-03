@@ -1,0 +1,10 @@
+﻿Metric,Value,Type,Note
+Annualized Return,0.1270008719341824,Return,CAGR over 13.0y
+Annualized Volatility,0.13683634957694005,Risk,"std(monthly)*sqrt(12), ddof=1"
+Sharpe Ratio,0.8249259600935542,Risk-adjusted,"sqrt(12)*mean(excess)/std(excess), 逐月rf"
+Maximum Drawdown,-0.17339779671943478,Risk,2020-01~2020-03
+Mean Monthly Return,0.010789624870739223,Return,
+Median Monthly Return,0.0147149963392491,Return,
+Total Wealth,4.731679027177507,Return,1.0起始
+Positive Months,0.6987179487179487,Return,109/156
+Risk-Free Allocation Months,17.0,Risk,n<MIN_REGIME_SAMPLES
