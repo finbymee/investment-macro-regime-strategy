@@ -9,6 +9,8 @@ __pycache__/
 /00_公共资源/PIT_CPI_History.csv
 /00_公共资源/PIT_INDPRO_History.csv
 /00_公共资源/PIT_Monthly_Snapshots/
+/00_公共资源/滚动方案数据/PIT_Monthly_Snapshots_2005_2025.csv
+/00_公共资源/数据核对/*_原始数据.csv
 /00_公共资源/data/
 /00_公共资源/logs/
 /00_公共资源/滚动方案数据/Investments_数据集.xlsx
